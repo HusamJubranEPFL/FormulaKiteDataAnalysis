@@ -1,0 +1,952 @@
+[
+  {
+    "run": "06_06_Run1",
+    "intervals": [
+      {
+        "start_time": 1749217560.056,
+        "end_time": 1749218010.259,
+        "duration": 450.20300006866455,
+        "boat1_name": "Gian Stragiotti",
+        "boat2_name": "Karl Maeder",
+        "avg_SOG_boat1": 17.423806351321343,
+        "avg_SOG_boat2": 18.25294248278925,
+        "SOG_variation_boat1": 6.81683682640926,
+        "SOG_variation_boat2": 4.47219998972931,
+        "stability_score": 0.8679030834261884,
+        "avg TWA boat1": -17.778360426382413,
+        "avg TWA boat2": -12.949204621195287,
+        "boat1_total_weight": 106.77,
+        "boat1_master_leeward": false,
+        "boat1_mast_brand": "Levi",
+        "boat2_total_weight": 100.97500000000001,
+        "boat2_master_leeward": true,
+        "boat2_mast_brand": "Levi"
+      }
+    ]
+  },
+  {
+    "run": "06_06_Run2",
+    "intervals": [
+      {
+        "start_time": 1749218310.076,
+        "end_time": 1749218819.956,
+        "duration": 509.8800001144409,
+        "boat1_name": "Gian Stragiotti",
+        "boat2_name": "Karl Maeder",
+        "avg_SOG_boat1": 17.149019607843137,
+        "avg_SOG_boat2": 17.65370115845278,
+        "SOG_variation_boat1": 5.890127977331132,
+        "SOG_variation_boat2": 4.650418785531626,
+        "stability_score": 0.8829788691697338,
+        "avg TWA boat1": -11.329564509803921,
+        "avg TWA boat2": -11.869624509033779,
+        "boat1_total_weight": 106.77,
+        "boat1_master_leeward": true,
+        "boat1_mast_brand": "Levi",
+        "boat2_total_weight": 100.97500000000001,
+        "boat2_master_leeward": false,
+        "boat2_mast_brand": "Levi"
+      }
+    ]
+  },
+  {
+    "run": "06_06_Run3",
+    "intervals": [
+      {
+        "start_time": 1749218940.078,
+        "end_time": 1749219419.956,
+        "duration": 479.87800002098083,
+        "boat1_name": "Gian Stragiotti",
+        "boat2_name": "Karl Maeder",
+        "avg_SOG_boat1": 17.85204166666667,
+        "avg_SOG_boat2": 17.071447963800903,
+        "SOG_variation_boat1": 5.014777495583197,
+        "SOG_variation_boat2": 6.293304321165732,
+        "stability_score": 0.8790042094431265,
+        "avg TWA boat1": -7.833627839133156,
+        "avg TWA boat2": -2.945881674208146,
+        "boat1_total_weight": 106.77,
+        "boat1_master_leeward": false,
+        "boat1_mast_brand": "Levi",
+        "boat2_total_weight": 100.97500000000001,
+        "boat2_master_leeward": true,
+        "boat2_mast_brand": "Levi"
+      }
+    ]
+  },
+  {
+    "run": "06_06_Run4",
+    "intervals": [
+      {
+        "start_time": 1749219480.062,
+        "end_time": 1749219959.957,
+        "duration": 479.8949999809265,
+        "boat1_name": "Gian Stragiotti",
+        "boat2_name": "Karl Maeder",
+        "avg_SOG_boat1": 17.3203125,
+        "avg_SOG_boat2": 15.699832109129066,
+        "SOG_variation_boat1": 6.0213987642395015,
+        "SOG_variation_boat2": 7.560644542603395,
+        "stability_score": 0.8645144434552207,
+        "avg TWA boat1": -22.15685020833333,
+        "avg TWA boat2": -16.323337531486146,
+        "boat1_total_weight": 106.77,
+        "boat1_master_leeward": true,
+        "boat1_mast_brand": "Levi",
+        "boat2_total_weight": 100.97500000000001,
+        "boat2_master_leeward": false,
+        "boat2_mast_brand": "Levi"
+      }
+    ]
+  },
+  {
+    "run": "06_06_Run5",
+    "intervals": [
+      {
+        "start_time": 1749220620.062,
+        "end_time": 1749221039.963,
+        "duration": 419.9010000228882,
+        "boat1_name": "Karl Maeder",
+        "boat2_name": "SenseBoard",
+        "avg_SOG_boat1": 18.87611904761905,
+        "avg_SOG_boat2": 17.894309523809525,
+        "SOG_variation_boat1": 4.79118561229263,
+        "SOG_variation_boat2": 6.738805982687695,
+        "stability_score": 0.8709206730880196,
+        "avg TWA boat1": -30.9476056203858,
+        "avg TWA boat2": -21.931749761904758,
+        "boat1_total_weight": 100.97500000000001,
+        "boat1_master_leeward": true,
+        "boat1_mast_brand": "Levi",
+        "boat2_total_weight": 109.08999999999999,
+        "boat2_master_leeward": false,
+        "boat2_mast_brand": "Levi"
+      }
+    ]
+  },
+  {
+    "run": "06_06_Run6",
+    "intervals": [
+      {
+        "start_time": 1749221220.072,
+        "end_time": 1749221639.961,
+        "duration": 419.88899993896484,
+        "boat1_name": "Karl Maeder",
+        "boat2_name": "SenseBoard",
+        "avg_SOG_boat1": 17.95654761904762,
+        "avg_SOG_boat2": 18.08535714285714,
+        "SOG_variation_boat1": 6.822277992295682,
+        "SOG_variation_boat2": 6.917728164568753,
+        "stability_score": 0.8482090503755269,
+        "avg TWA boat1": -14.905479047619044,
+        "avg TWA boat2": -17.967239104548703,
+        "boat1_total_weight": 100.97500000000001,
+        "boat1_master_leeward": false,
+        "boat1_mast_brand": "Levi",
+        "boat2_total_weight": 109.08999999999999,
+        "boat2_master_leeward": true,
+        "boat2_mast_brand": "Levi"
+      }
+    ]
+  },
+  {
+    "run": "06_06_Run7",
+    "intervals": [
+      {
+        "start_time": 1749221760.064,
+        "end_time": 1749222179.961,
+        "duration": 419.8970000743866,
+        "boat1_name": "Karl Maeder",
+        "boat2_name": "SenseBoard",
+        "avg_SOG_boat1": 17.677380952380954,
+        "avg_SOG_boat2": 16.51597619047619,
+        "SOG_variation_boat1": 6.575353448103501,
+        "SOG_variation_boat2": 8.73670020425711,
+        "stability_score": 0.8394374237286613,
+        "avg TWA boat1": -16.349551559895204,
+        "avg TWA boat2": -22.23059,
+        "boat1_total_weight": 100.97500000000001,
+        "boat1_master_leeward": true,
+        "boat1_mast_brand": "Levi",
+        "boat2_total_weight": 109.08999999999999,
+        "boat2_master_leeward": false,
+        "boat2_mast_brand": "Levi"
+      }
+    ]
+  },
+  {
+    "run": "06_06_Run8",
+    "intervals": [
+      {
+        "start_time": 1749222240.071,
+        "end_time": 1749222659.963,
+        "duration": 419.8919999599457,
+        "boat1_name": "Karl Maeder",
+        "boat2_name": "SenseBoard",
+        "avg_SOG_boat1": 18.67735714285714,
+        "avg_SOG_boat2": 16.921238095238095,
+        "SOG_variation_boat1": 5.2977943139187715,
+        "SOG_variation_boat2": 7.97306201680187,
+        "stability_score": 0.8584364233760005,
+        "avg TWA boat1": -33.349131904761904,
+        "avg TWA boat2": -19.70366539652298,
+        "boat1_total_weight": 100.97500000000001,
+        "boat1_master_leeward": false,
+        "boat1_mast_brand": "Levi",
+        "boat2_total_weight": 109.08999999999999,
+        "boat2_master_leeward": true,
+        "boat2_mast_brand": "Levi"
+      }
+    ]
+  },
+  {
+    "run": "07_06_Run1",
+    "intervals": [
+      {
+        "start_time": 1749296880.076,
+        "end_time": 1749297239.956,
+        "duration": 359.8800001144409,
+        "boat1_name": "Gian Stragiotti",
+        "boat2_name": "Karl Maeder",
+        "avg_SOG_boat1": 19.39619444444444,
+        "avg_SOG_boat2": 19.186194444444443,
+        "SOG_variation_boat1": 5.80885675979038,
+        "SOG_variation_boat2": 5.758852804583994,
+        "stability_score": 0.8536264458710544,
+        "avg TWA boat1": -32.23224666666667,
+        "avg TWA boat2": -23.49498443579767,
+        "boat1_total_weight": 108.19,
+        "boat1_master_leeward": false,
+        "boat1_mast_brand": "Levi",
+        "boat2_total_weight": 100.97500000000001,
+        "boat2_master_leeward": true,
+        "boat2_mast_brand": "Levi"
+      }
+    ]
+  },
+  {
+    "run": "07_06_Run2",
+    "intervals": [
+      {
+        "start_time": 1749297420.063,
+        "end_time": 1749297839.954,
+        "duration": 419.8910000324249,
+        "boat1_name": "Gian Stragiotti",
+        "boat2_name": "Karl Maeder",
+        "avg_SOG_boat1": 17.614309523809524,
+        "avg_SOG_boat2": 17.896047619047618,
+        "SOG_variation_boat1": 7.453730738929579,
+        "SOG_variation_boat2": 6.501690739319199,
+        "stability_score": 0.8526894986466164,
+        "avg TWA boat1": -24.060684448678256,
+        "avg TWA boat2": -26.836683257918555,
+        "boat1_total_weight": 108.19,
+        "boat1_master_leeward": true,
+        "boat1_mast_brand": "Levi",
+        "boat2_total_weight": 100.97500000000001,
+        "boat2_master_leeward": false,
+        "boat2_mast_brand": "Levi"
+      }
+    ]
+  },
+  {
+    "run": "07_06_Run3",
+    "intervals": [
+      {
+        "start_time": 1749298380.064,
+        "end_time": 1749298799.964,
+        "duration": 419.90000009536743,
+        "boat1_name": "Gian Stragiotti",
+        "boat2_name": "SenseBoard",
+        "avg_SOG_boat1": 18.49292857142857,
+        "avg_SOG_boat2": 14.652547619047619,
+        "SOG_variation_boat1": 5.335989950714406,
+        "SOG_variation_boat2": 9.132083261060622,
+        "stability_score": 0.8613550867824746,
+        "avg TWA boat1": -10.339448809523809,
+        "avg TWA boat2": -18.977113360323887,
+        "boat1_total_weight": 108.19,
+        "boat1_master_leeward": false,
+        "boat1_mast_brand": "Levi",
+        "boat2_total_weight": 102.89,
+        "boat2_master_leeward": true,
+        "boat2_mast_brand": "Levi"
+      }
+    ]
+  },
+  {
+    "run": "07_06_Run4",
+    "intervals": [
+      {
+        "start_time": 1749299100.059,
+        "end_time": 1749299519.956,
+        "duration": 419.8970000743866,
+        "boat1_name": "Gian Stragiotti",
+        "boat2_name": "SenseBoard",
+        "avg_SOG_boat1": 18.37988095238095,
+        "avg_SOG_boat2": 18.813833333333335,
+        "SOG_variation_boat1": 5.460553076391584,
+        "SOG_variation_boat2": 4.937517820716803,
+        "stability_score": 0.8764522432529406,
+        "avg TWA boat1": -26.143921904761903,
+        "avg TWA boat2": -15.151262919742797,
+        "boat1_total_weight": 108.19,
+        "boat1_master_leeward": true,
+        "boat1_mast_brand": "Levi",
+        "boat2_total_weight": 102.89,
+        "boat2_master_leeward": false,
+        "boat2_mast_brand": "Levi"
+      }
+    ]
+  },
+  {
+    "run": "07_06_Run5",
+    "intervals": [
+      {
+        "start_time": 1749299640.066,
+        "end_time": 1749300059.956,
+        "duration": 419.8900001049042,
+        "boat1_name": "Gian Stragiotti",
+        "boat2_name": "SenseBoard",
+        "avg_SOG_boat1": 17.936500000000002,
+        "avg_SOG_boat2": 16.903247373447943,
+        "SOG_variation_boat1": 6.034356556400504,
+        "SOG_variation_boat2": 7.563648811115188,
+        "stability_score": 0.8661561475625522,
+        "avg TWA boat1": -11.450855000000002,
+        "avg TWA boat2": -8.936395748746122,
+        "boat1_total_weight": 108.19,
+        "boat1_master_leeward": false,
+        "boat1_mast_brand": "Levi",
+        "boat2_total_weight": 102.89,
+        "boat2_master_leeward": true,
+        "boat2_mast_brand": "Levi"
+      }
+    ]
+  },
+  {
+    "run": "07_06_Run6",
+    "intervals": [
+      {
+        "start_time": 1749300300.059,
+        "end_time": 1749300659.954,
+        "duration": 359.8949999809265,
+        "boat1_name": "Gian Stragiotti",
+        "boat2_name": "SenseBoard",
+        "avg_SOG_boat1": 18.470333333333333,
+        "avg_SOG_boat2": 19.232138888888887,
+        "SOG_variation_boat1": 6.933312548504407,
+        "SOG_variation_boat2": 5.501314893230073,
+        "stability_score": 0.8595665309412508,
+        "avg TWA boat1": -14.498718532925807,
+        "avg TWA boat2": -4.683657222222221,
+        "boat1_total_weight": 108.19,
+        "boat1_master_leeward": true,
+        "boat1_mast_brand": "Levi",
+        "boat2_total_weight": 102.89,
+        "boat2_master_leeward": false,
+        "boat2_mast_brand": "Levi"
+      }
+    ]
+  },
+  {
+    "run": "07_06_Run7",
+    "intervals": [
+      {
+        "start_time": 1749301080.06,
+        "end_time": 1749301499.952,
+        "duration": 419.8919999599457,
+        "boat1_name": "Karl Maeder",
+        "boat2_name": "SenseBoard",
+        "avg_SOG_boat1": 18.996976190476186,
+        "avg_SOG_boat2": 18.38390476190476,
+        "SOG_variation_boat1": 4.629635517964883,
+        "SOG_variation_boat2": 6.01350175627189,
+        "stability_score": 0.8727530437073783,
+        "avg TWA boat1": -6.294990473922365,
+        "avg TWA boat2": -12.812908549654681,
+        "boat1_total_weight": 100.97500000000001,
+        "boat1_master_leeward": true,
+        "boat1_mast_brand": "Levi",
+        "boat2_total_weight": 109.08999999999999,
+        "boat2_master_leeward": false,
+        "boat2_mast_brand": "Levi"
+      }
+    ]
+  },
+  {
+    "run": "07_06_Run8",
+    "intervals": [
+      {
+        "start_time": 1749301622.059,
+        "end_time": 1749302039.954,
+        "duration": 417.8949999809265,
+        "boat1_name": "Karl Maeder",
+        "boat2_name": "SenseBoard",
+        "avg_SOG_boat1": 17.063779904306223,
+        "avg_SOG_boat2": 17.030191387559807,
+        "SOG_variation_boat1": 7.783726163179951,
+        "SOG_variation_boat2": 8.241658604374635,
+        "stability_score": 0.8390004076555111,
+        "avg TWA boat1": -32.701628468899514,
+        "avg TWA boat2": -34.50244221105527,
+        "boat1_total_weight": 100.97500000000001,
+        "boat1_master_leeward": false,
+        "boat1_mast_brand": "Levi",
+        "boat2_total_weight": 109.08999999999999,
+        "boat2_master_leeward": true,
+        "boat2_mast_brand": "Levi"
+      }
+    ]
+  },
+  {
+    "run": "07_06_Run9",
+    "intervals": [
+      {
+        "start_time": 1749302100.063,
+        "end_time": 1749302459.953,
+        "duration": 359.8900001049042,
+        "boat1_name": "Karl Maeder",
+        "boat2_name": "SenseBoard",
+        "avg_SOG_boat1": 17.52802777777778,
+        "avg_SOG_boat2": 17.726555555555557,
+        "SOG_variation_boat1": 8.930039311835412,
+        "SOG_variation_boat2": 8.532638109732934,
+        "stability_score": 0.8577512127024695,
+        "avg TWA boat1": -39.47022638888889,
+        "avg TWA boat2": -40.77900889382989,
+        "boat1_total_weight": 100.97500000000001,
+        "boat1_master_leeward": true,
+        "boat1_mast_brand": "Levi",
+        "boat2_total_weight": 109.08999999999999,
+        "boat2_master_leeward": false,
+        "boat2_mast_brand": "Levi"
+      }
+    ]
+  },
+  {
+    "run": "07_06_Run10",
+    "intervals": [
+      {
+        "start_time": 1749302700.076,
+        "end_time": 1749303065.954,
+        "duration": 365.87800002098083,
+        "boat1_name": "Karl Maeder",
+        "boat2_name": "SenseBoard",
+        "avg_SOG_boat1": 17.61601092896175,
+        "avg_SOG_boat2": 18.091338797814206,
+        "SOG_variation_boat1": 7.200898067331847,
+        "SOG_variation_boat2": 7.822205367625368,
+        "stability_score": 0.8087694579393203,
+        "avg TWA boat1": -35.03303469945355,
+        "avg TWA boat2": -16.074762230117518,
+        "boat1_total_weight": 100.97500000000001,
+        "boat1_master_leeward": false,
+        "boat1_mast_brand": "Levi",
+        "boat2_total_weight": 109.08999999999999,
+        "boat2_master_leeward": true,
+        "boat2_mast_brand": "Levi"
+      }
+    ]
+  },
+  {
+    "run": "09_06_Run1",
+    "intervals": [
+      {
+        "start_time": 1749469860.062,
+        "end_time": 1749470219.954,
+        "duration": 359.8919999599457,
+        "boat1_name": "Gian Stragiotti",
+        "boat2_name": "Karl Maeder",
+        "avg_SOG_boat1": 14.764916666666666,
+        "avg_SOG_boat2": 15.351333333333333,
+        "SOG_variation_boat1": 9.076551639077978,
+        "SOG_variation_boat2": 8.30548906093202,
+        "stability_score": 0.8033687037727962,
+        "avg TWA boat1": -21.790300833333333,
+        "avg TWA boat2": -19.01163739927758,
+        "boat1_total_weight": 108.19,
+        "boat1_master_leeward": false,
+        "boat1_mast_brand": "Levi",
+        "boat2_total_weight": 100.97500000000001,
+        "boat2_master_leeward": true,
+        "boat2_mast_brand": "Levi"
+      }
+    ]
+  },
+  {
+    "run": "09_06_Run2",
+    "intervals": [
+      {
+        "start_time": 1749470280.061,
+        "end_time": 1749470639.956,
+        "duration": 359.8949999809265,
+        "boat1_name": "Gian Stragiotti",
+        "boat2_name": "Karl Maeder",
+        "avg_SOG_boat1": 17.454805555555556,
+        "avg_SOG_boat2": 17.806414662084766,
+        "SOG_variation_boat1": 6.413633732603125,
+        "SOG_variation_boat2": 5.67833798652317,
+        "stability_score": 0.8232924157448602,
+        "avg TWA boat1": -13.060939983328701,
+        "avg TWA boat2": -13.20773911798396,
+        "boat1_total_weight": 108.19,
+        "boat1_master_leeward": true,
+        "boat1_mast_brand": "Levi",
+        "boat2_total_weight": 100.97500000000001,
+        "boat2_master_leeward": false,
+        "boat2_mast_brand": "Levi"
+      }
+    ]
+  },
+  {
+    "run": "09_06_Run4",
+    "intervals": [
+      {
+        "start_time": 1749472020.06,
+        "end_time": 1749472379.956,
+        "duration": 359.89600014686584,
+        "boat1_name": "Karl Maeder",
+        "boat2_name": "SenseBoard",
+        "avg_SOG_boat1": 20.335055555555556,
+        "avg_SOG_boat2": 20.623333333333335,
+        "SOG_variation_boat1": 5.580731746019561,
+        "SOG_variation_boat2": 5.455318518558516,
+        "stability_score": 0.8465741083418576,
+        "avg TWA boat1": -24.721033342595163,
+        "avg TWA boat2": -24.253824951375385,
+        "boat1_total_weight": 106.97500000000001,
+        "boat1_master_leeward": false,
+        "boat1_mast_brand": "Levi",
+        "boat2_total_weight": 109.08999999999999,
+        "boat2_master_leeward": true,
+        "boat2_mast_brand": "Levi"
+      }
+    ]
+  },
+  {
+    "run": "09_06_Run5",
+    "intervals": [
+      {
+        "start_time": 1749472560.064,
+        "end_time": 1749472919.956,
+        "duration": 359.89200019836426,
+        "boat1_name": "Karl Maeder",
+        "boat2_name": "SenseBoard",
+        "avg_SOG_boat1": 20.280777777777775,
+        "avg_SOG_boat2": 17.657138888888888,
+        "SOG_variation_boat1": 5.185500062490499,
+        "SOG_variation_boat2": 7.312161943616897,
+        "stability_score": 0.8199816347437354,
+        "avg TWA boat1": -27.187715198666297,
+        "avg TWA boat2": -17.214756321200337,
+        "boat1_total_weight": 106.97500000000001,
+        "boat1_master_leeward": true,
+        "boat1_mast_brand": "Levi",
+        "boat2_total_weight": 109.08999999999999,
+        "boat2_master_leeward": false,
+        "boat2_mast_brand": "Levi"
+      }
+    ]
+  },
+  {
+    "run": "09_06_Run6",
+    "intervals": [
+      {
+        "start_time": 1749473040.058,
+        "end_time": 1749473399.961,
+        "duration": 359.9029998779297,
+        "boat1_name": "Karl Maeder",
+        "boat2_name": "SenseBoard",
+        "avg_SOG_boat1": 19.834222222222227,
+        "avg_SOG_boat2": 19.63505555555556,
+        "SOG_variation_boat1": 6.486803750802334,
+        "SOG_variation_boat2": 5.928180799192129,
+        "stability_score": 0.8326817914687707,
+        "avg TWA boat1": -30.73508974715199,
+        "avg TWA boat2": -34.95206724090025,
+        "boat1_total_weight": 106.97500000000001,
+        "boat1_master_leeward": false,
+        "boat1_mast_brand": "Levi",
+        "boat2_total_weight": 109.08999999999999,
+        "boat2_master_leeward": true,
+        "boat2_mast_brand": "Levi"
+      }
+    ]
+  },
+  {
+    "run": "09_06_Run7",
+    "intervals": [
+      {
+        "start_time": 1749473520.053,
+        "end_time": 1749473879.957,
+        "duration": 359.904000043869,
+        "boat1_name": "Karl Maeder",
+        "boat2_name": "SenseBoard",
+        "avg_SOG_boat1": 18.109194444444444,
+        "avg_SOG_boat2": 19.676805555555557,
+        "SOG_variation_boat1": 8.235617616005324,
+        "SOG_variation_boat2": 5.192139132398426,
+        "stability_score": 0.8338157998415914,
+        "avg TWA boat1": -18.067205612670186,
+        "avg TWA boat2": -44.003869963878856,
+        "boat1_total_weight": 106.97500000000001,
+        "boat1_master_leeward": true,
+        "boat1_mast_brand": "Levi",
+        "boat2_total_weight": 109.08999999999999,
+        "boat2_master_leeward": false,
+        "boat2_mast_brand": "Levi"
+      }
+    ]
+  },
+  {
+    "run": "09_06_Run8",
+    "intervals": [
+      {
+        "start_time": 1749474180.051,
+        "end_time": 1749474599.96,
+        "duration": 419.90899991989136,
+        "boat1_name": "Karl Maeder",
+        "boat2_name": "SenseBoard",
+        "avg_SOG_boat1": 18.564309523809523,
+        "avg_SOG_boat2": 17.978690476190476,
+        "SOG_variation_boat1": 6.466961117198681,
+        "SOG_variation_boat2": 8.4286595146564,
+        "stability_score": 0.8323625766799431,
+        "avg TWA boat1": -31.527773279352225,
+        "avg TWA boat2": -36.7048883067397,
+        "boat1_total_weight": 100.97500000000001,
+        "boat1_master_leeward": false,
+        "boat1_mast_brand": "Levi",
+        "boat2_total_weight": 115.08999999999999,
+        "boat2_master_leeward": true,
+        "boat2_mast_brand": "Levi"
+      }
+    ]
+  },
+  {
+    "run": "09_06_Run9",
+    "intervals": [
+      {
+        "start_time": 1749474840.073,
+        "end_time": 1749475199.96,
+        "duration": 359.88700008392334,
+        "boat1_name": "Karl Maeder",
+        "boat2_name": "SenseBoard",
+        "avg_SOG_boat1": 19.99908333333333,
+        "avg_SOG_boat2": 19.56211111111111,
+        "SOG_variation_boat1": 5.195692719236898,
+        "SOG_variation_boat2": 5.586288237278088,
+        "stability_score": 0.8691079370023462,
+        "avg TWA boat1": -44.01639972222222,
+        "avg TWA boat2": -44.187121422617395,
+        "boat1_total_weight": 100.97500000000001,
+        "boat1_master_leeward": true,
+        "boat1_mast_brand": "Levi",
+        "boat2_total_weight": 115.08999999999999,
+        "boat2_master_leeward": false,
+        "boat2_mast_brand": "Levi"
+      }
+    ]
+  },
+  {
+    "run": "09_06_Run10",
+    "intervals": [
+      {
+        "start_time": 1749475380.061,
+        "end_time": 1749475739.964,
+        "duration": 359.9029998779297,
+        "boat1_name": "Karl Maeder",
+        "boat2_name": "SenseBoard",
+        "avg_SOG_boat1": 19.69836111111111,
+        "avg_SOG_boat2": 19.769416666666665,
+        "SOG_variation_boat1": 5.456230148951897,
+        "SOG_variation_boat2": 5.446960216247973,
+        "stability_score": 0.8586973891589018,
+        "avg TWA boat1": -40.131807724367874,
+        "avg TWA boat2": -14.270637777777774,
+        "boat1_total_weight": 100.97500000000001,
+        "boat1_master_leeward": false,
+        "boat1_mast_brand": "Levi",
+        "boat2_total_weight": 115.08999999999999,
+        "boat2_master_leeward": true,
+        "boat2_mast_brand": "Levi"
+      }
+    ]
+  },
+  {
+    "run": "09_06_Run11",
+    "intervals": [
+      {
+        "start_time": 1749475920.062,
+        "end_time": 1749476339.959,
+        "duration": 419.8970000743866,
+        "boat1_name": "Karl Maeder",
+        "boat2_name": "SenseBoard",
+        "avg_SOG_boat1": 17.560619047619046,
+        "avg_SOG_boat2": 19.1592619047619,
+        "SOG_variation_boat1": 7.458089719236107,
+        "SOG_variation_boat2": 5.493133684310728,
+        "stability_score": 0.8644139364962506,
+        "avg TWA boat1": -40.771323410335796,
+        "avg TWA boat2": -35.71635476190477,
+        "boat1_total_weight": 100.97500000000001,
+        "boat1_master_leeward": true,
+        "boat1_mast_brand": "Levi",
+        "boat2_total_weight": 115.08999999999999,
+        "boat2_master_leeward": false,
+        "boat2_mast_brand": "Levi"
+      }
+    ]
+  },
+  {
+    "run": "10_06_Run1",
+    "intervals": [
+      {
+        "start_time": 1749558360.072,
+        "end_time": 1749558779.952,
+        "duration": 419.87999987602234,
+        "boat1_name": "Gian Stragiotti",
+        "boat2_name": "SenseBoard",
+        "avg_SOG_boat1": 19.375071428571434,
+        "avg_SOG_boat2": 18.03088095238095,
+        "SOG_variation_boat1": 4.544624600540817,
+        "SOG_variation_boat2": 6.014761248742162,
+        "stability_score": 0.8669839397637774,
+        "avg TWA boat1": -15.09248119047619,
+        "avg TWA boat2": -3.774684686830192,
+        "boat1_total_weight": 106.195,
+        "boat1_master_leeward": false,
+        "boat1_mast_brand": "Chub",
+        "boat2_total_weight": 102.89,
+        "boat2_master_leeward": true,
+        "boat2_mast_brand": "Levi"
+      }
+    ]
+  },
+  {
+    "run": "10_06_Run2",
+    "intervals": [
+      {
+        "start_time": 1749558840.063,
+        "end_time": 1749559319.943,
+        "duration": 479.8800001144409,
+        "boat1_name": "Gian Stragiotti",
+        "boat2_name": "SenseBoard",
+        "avg_SOG_boat1": 15.457354166666667,
+        "avg_SOG_boat2": 15.594395833333335,
+        "SOG_variation_boat1": 9.15292412768095,
+        "SOG_variation_boat2": 8.546816504312623,
+        "stability_score": 0.8435206814964517,
+        "avg TWA boat1": 11.476548864346737,
+        "avg TWA boat2": -1.5698672640133327,
+        "boat1_total_weight": 106.195,
+        "boat1_master_leeward": true,
+        "boat1_mast_brand": "Chub",
+        "boat2_total_weight": 102.89,
+        "boat2_master_leeward": false,
+        "boat2_mast_brand": "Levi"
+      }
+    ]
+  },
+  {
+    "run": "10_06_Run3",
+    "intervals": [
+      {
+        "start_time": 1749559320.069,
+        "end_time": 1749559739.954,
+        "duration": 419.88499999046326,
+        "boat1_name": "Gian Stragiotti",
+        "boat2_name": "SenseBoard",
+        "avg_SOG_boat1": 17.86502380952381,
+        "avg_SOG_boat2": 17.672285714285717,
+        "SOG_variation_boat1": 7.31659927221151,
+        "SOG_variation_boat2": 7.318361651067075,
+        "stability_score": 0.834548159708345,
+        "avg TWA boat1": 2.4004492857142865,
+        "avg TWA boat2": 2.24931197904263,
+        "boat1_total_weight": 106.195,
+        "boat1_master_leeward": false,
+        "boat1_mast_brand": "Chub",
+        "boat2_total_weight": 102.89,
+        "boat2_master_leeward": true,
+        "boat2_mast_brand": "Levi"
+      }
+    ]
+  },
+  {
+    "run": "10_06_Run4",
+    "intervals": [
+      {
+        "start_time": 1749559860.066,
+        "end_time": 1749560279.953,
+        "duration": 419.88700008392334,
+        "boat1_name": "Gian Stragiotti",
+        "boat2_name": "SenseBoard",
+        "avg_SOG_boat1": 18.12564285714286,
+        "avg_SOG_boat2": 18.49997619047619,
+        "SOG_variation_boat1": 6.73656952463913,
+        "SOG_variation_boat2": 6.025501691585411,
+        "stability_score": 0.8458510754494759,
+        "avg TWA boat1": -7.300265539414147,
+        "avg TWA boat2": -10.348375565610858,
+        "boat1_total_weight": 106.195,
+        "boat1_master_leeward": true,
+        "boat1_mast_brand": "Chub",
+        "boat2_total_weight": 102.89,
+        "boat2_master_leeward": false,
+        "boat2_mast_brand": "Levi"
+      }
+    ]
+  },
+  {
+    "run": "10_06_Run5",
+    "intervals": [
+      {
+        "start_time": 1749560400.058,
+        "end_time": 1749560879.959,
+        "duration": 479.9010000228882,
+        "boat1_name": "Gian Stragiotti",
+        "boat2_name": "SenseBoard",
+        "avg_SOG_boat1": 16.340541666666667,
+        "avg_SOG_boat2": 16.06475,
+        "SOG_variation_boat1": 7.592708122055515,
+        "SOG_variation_boat2": 7.747994728776563,
+        "stability_score": 0.8627812328389675,
+        "avg TWA boat1": 1.2895120833333356,
+        "avg TWA boat2": -1.4043033965409477,
+        "boat1_total_weight": 106.195,
+        "boat1_master_leeward": false,
+        "boat1_mast_brand": "Chub",
+        "boat2_total_weight": 102.89,
+        "boat2_master_leeward": true,
+        "boat2_mast_brand": "Levi"
+      }
+    ]
+  },
+  {
+    "run": "10_06_Run6",
+    "intervals": [
+      {
+        "start_time": 1749561060.064,
+        "end_time": 1749561479.954,
+        "duration": 419.8900001049042,
+        "boat1_name": "Karl Maeder",
+        "boat2_name": "SenseBoard",
+        "avg_SOG_boat1": 17.592190476190474,
+        "avg_SOG_boat2": 17.180190476190475,
+        "SOG_variation_boat1": 7.826386020041643,
+        "SOG_variation_boat2": 7.63592759884098,
+        "stability_score": 0.8244218354586133,
+        "avg TWA boat1": -4.157246963562749,
+        "avg TWA boat2": -3.119938794951184,
+        "boat1_total_weight": 99.995,
+        "boat1_master_leeward": false,
+        "boat1_mast_brand": "Chub",
+        "boat2_total_weight": 109.08999999999999,
+        "boat2_master_leeward": true,
+        "boat2_mast_brand": "Levi"
+      }
+    ]
+  },
+  {
+    "run": "10_06_Run7",
+    "intervals": [
+      {
+        "start_time": 1749561600.066,
+        "end_time": 1749562019.954,
+        "duration": 419.8880000114441,
+        "boat1_name": "Karl Maeder",
+        "boat2_name": "SenseBoard",
+        "avg_SOG_boat1": 17.75797619047619,
+        "avg_SOG_boat2": 17.56797619047619,
+        "SOG_variation_boat1": 7.698382914568091,
+        "SOG_variation_boat2": 7.7452780104593,
+        "stability_score": 0.8492811874689004,
+        "avg TWA boat1": -3.412411904761906,
+        "avg TWA boat2": -11.456226060028584,
+        "boat1_total_weight": 99.995,
+        "boat1_master_leeward": true,
+        "boat1_mast_brand": "Chub",
+        "boat2_total_weight": 109.08999999999999,
+        "boat2_master_leeward": false,
+        "boat2_mast_brand": "Levi"
+      }
+    ]
+  },
+  {
+    "run": "10_06_Run8",
+    "intervals": [
+      {
+        "start_time": 1749562260.08,
+        "end_time": 1749562619.956,
+        "duration": 359.87600016593933,
+        "boat1_name": "Karl Maeder",
+        "boat2_name": "SenseBoard",
+        "avg_SOG_boat1": 19.40013888888889,
+        "avg_SOG_boat2": 18.308694444444445,
+        "SOG_variation_boat1": 6.422273211335959,
+        "SOG_variation_boat2": 7.176848678231491,
+        "stability_score": 0.829021853793412,
+        "avg TWA boat1": -31.75533611111111,
+        "avg TWA boat2": -28.55220561267018,
+        "boat1_total_weight": 99.995,
+        "boat1_master_leeward": false,
+        "boat1_mast_brand": "Chub",
+        "boat2_total_weight": 109.08999999999999,
+        "boat2_master_leeward": true,
+        "boat2_mast_brand": "Levi"
+      }
+    ]
+  },
+  {
+    "run": "10_06_Run9",
+    "intervals": [
+      {
+        "start_time": 1749562680.064,
+        "end_time": 1749563039.953,
+        "duration": 359.8890001773834,
+        "boat1_name": "Karl Maeder",
+        "boat2_name": "SenseBoard",
+        "avg_SOG_boat1": 19.289777777777775,
+        "avg_SOG_boat2": 19.460222222222225,
+        "SOG_variation_boat1": 6.575516905004297,
+        "SOG_variation_boat2": 6.324618667106134,
+        "stability_score": 0.8282303096611878,
+        "avg TWA boat1": -16.73655583333333,
+        "avg TWA boat2": -19.359009724923595,
+        "boat1_total_weight": 99.995,
+        "boat1_master_leeward": true,
+        "boat1_mast_brand": "Chub",
+        "boat2_total_weight": 109.08999999999999,
+        "boat2_master_leeward": false,
+        "boat2_mast_brand": "Levi"
+      }
+    ]
+  },
+  {
+    "run": "10_06_Run10",
+    "intervals": [
+      {
+        "start_time": 1749563220.063,
+        "end_time": 1749563643.953,
+        "duration": 423.8900001049042,
+        "boat1_name": "Karl Maeder",
+        "boat2_name": "SenseBoard",
+        "avg_SOG_boat1": 14.056084905660377,
+        "avg_SOG_boat2": 15.742311320754716,
+        "SOG_variation_boat1": 9.59712378044298,
+        "SOG_variation_boat2": 8.616784826033381,
+        "stability_score": 0.8066357077264378,
+        "avg TWA boat1": -27.83181929700401,
+        "avg TWA boat2": -13.136340646378855,
+        "boat1_total_weight": 99.995,
+        "boat1_master_leeward": false,
+        "boat1_mast_brand": "Chub",
+        "boat2_total_weight": 109.08999999999999,
+        "boat2_master_leeward": true,
+        "boat2_mast_brand": "Levi"
+      }
+    ]
+  }
+]

@@ -1,0 +1,376 @@
+[
+  {
+    "date": "08_06",
+    "person": "Gian",
+    "run": "08_06_Run1",
+    "intervals": [
+      {
+        "maneuver_index": 1,
+        "start_time": 1749369693.056,
+        "end_time": 1749370020.156,
+        "duration": 327.09999990463257,
+        "boat1_name": "SenseBoard",
+        "avg_SOG_boat1": 19.43803981623277,
+        "avg_TWA_boat1": 3.890642879019909,
+        "maneuver_type": "undefined"
+      }
+    ]
+  },
+  {
+    "date": "08_06",
+    "person": "Gian",
+    "run": "08_06_Run2",
+    "intervals": [
+      {
+        "maneuver_index": 1,
+        "start_time": 1749370440.066,
+        "end_time": 1749370799.959,
+        "duration": 359.893000125885,
+        "boat1_name": "SenseBoard",
+        "avg_SOG_boat1": 19.79616666666667,
+        "avg_TWA_boat1": 1.1230091666666653,
+        "maneuver_type": "undefined"
+      }
+    ]
+  },
+  {
+    "date": "08_06",
+    "person": "Gian",
+    "run": "08_06_Run3",
+    "intervals": [
+      {
+        "maneuver_index": 1,
+        "start_time": 1749370980.078,
+        "end_time": 1749371340.556,
+        "duration": 360.4779999256134,
+        "boat1_name": "SenseBoard",
+        "avg_SOG_boat1": 20.574237382140875,
+        "avg_TWA_boat1": -3.580835274542429,
+        "maneuver_type": "undefined"
+      }
+    ]
+  },
+  {
+    "date": "08_06",
+    "person": "Gian",
+    "run": "08_06_Run4",
+    "intervals": [
+      {
+        "maneuver_index": 1,
+        "start_time": 1749371580.082,
+        "end_time": 1749372000.75,
+        "duration": 420.66799998283386,
+        "boat1_name": "SenseBoard",
+        "avg_SOG_boat1": 17.231416349809884,
+        "avg_TWA_boat1": 7.6622376425855485,
+        "maneuver_type": "undefined"
+      }
+    ]
+  },
+  {
+    "date": "08_06",
+    "person": "Gian",
+    "run": "08_06_Run5",
+    "intervals": [
+      {
+        "maneuver_index": 1,
+        "start_time": 1749372240.066,
+        "end_time": 1749372660.952,
+        "duration": 420.885999917984,
+        "boat1_name": "SenseBoard",
+        "avg_SOG_boat1": 19.378669833729216,
+        "avg_TWA_boat1": -0.636420902612828,
+        "maneuver_type": "undefined"
+      }
+    ]
+  },
+  {
+    "date": "08_06",
+    "person": "Karl",
+    "run": "08_06_Run1",
+    "intervals": [
+      {
+        "maneuver_index": 1,
+        "start_time": 1749368820.059,
+        "end_time": 1749369239.959,
+        "duration": 419.90000009536743,
+        "boat1_name": "Karl Maeder",
+        "avg_SOG_boat1": 16.300761904761902,
+        "avg_TWA_boat1": 3.4774061904761906,
+        "maneuver_type": "undefined"
+      }
+    ]
+  },
+  {
+    "date": "08_06",
+    "person": "Karl",
+    "run": "08_06_Run2",
+    "intervals": [
+      {
+        "maneuver_index": 1,
+        "start_time": 1749369600.076,
+        "end_time": 1749370019.956,
+        "duration": 419.8800001144409,
+        "boat1_name": "Karl Maeder",
+        "avg_SOG_boat1": 17.15197619047619,
+        "avg_TWA_boat1": 10.72645095238095,
+        "maneuver_type": "undefined"
+      }
+    ]
+  },
+  {
+    "date": "08_06",
+    "person": "Karl",
+    "run": "08_06_Run3",
+    "intervals": [
+      {
+        "maneuver_index": 1,
+        "start_time": 1749370266.957,
+        "end_time": 1749370619.953,
+        "duration": 352.9960000514984,
+        "boat1_name": "Karl Maeder",
+        "avg_SOG_boat1": 19.22531860662702,
+        "avg_TWA_boat1": 2.4719345794392518,
+        "maneuver_type": "undefined"
+      }
+    ]
+  },
+  {
+    "date": "08_06",
+    "person": "Karl",
+    "run": "08_06_Run4",
+    "intervals": [
+      {
+        "maneuver_index": 1,
+        "start_time": 1749370861.058,
+        "end_time": 1749371219.948,
+        "duration": 358.8899998664856,
+        "boat1_name": "Karl Maeder",
+        "avg_SOG_boat1": 19.093259052924797,
+        "avg_TWA_boat1": 11.833769080779945,
+        "maneuver_type": "undefined"
+      }
+    ]
+  },
+  {
+    "date": "08_06",
+    "person": "Karl",
+    "run": "08_06_Run5",
+    "intervals": [
+      {
+        "maneuver_index": 1,
+        "start_time": 1749371460.048,
+        "end_time": 1749371880.26,
+        "duration": 420.2119998931885,
+        "boat1_name": "Karl Maeder",
+        "avg_SOG_boat1": 18.398905543659293,
+        "avg_TWA_boat1": 6.612761598857958,
+        "maneuver_type": "undefined"
+      }
+    ]
+  },
+  {
+    "date": "08_06",
+    "person": "Karl",
+    "run": "08_06_Run6",
+    "intervals": [
+      {
+        "maneuver_index": 1,
+        "start_time": 1749372120.062,
+        "end_time": 1749372599.956,
+        "duration": 479.89400005340576,
+        "boat1_name": "Karl Maeder",
+        "avg_SOG_boat1": 17.505291666666665,
+        "avg_TWA_boat1": 12.582631666666666,
+        "maneuver_type": "undefined"
+      }
+    ]
+  },
+  {
+    "date": "11_06",
+    "person": "Gian",
+    "run": "11_06_Run1",
+    "intervals": [
+      {
+        "maneuver_index": 1,
+        "start_time": 1749644520.061,
+        "end_time": 1749644939.957,
+        "duration": 419.89599990844727,
+        "boat1_name": "Gian Stragiotti",
+        "avg_SOG_boat1": 20.26497619047619,
+        "avg_TWA_boat1": 6.347677142857142,
+        "maneuver_type": "undefined"
+      }
+    ]
+  },
+  {
+    "date": "11_06",
+    "person": "Gian",
+    "run": "11_06_Run2",
+    "intervals": [
+      {
+        "maneuver_index": 1,
+        "start_time": 1749645600.052,
+        "end_time": 1749646020.757,
+        "duration": 420.70499992370605,
+        "boat1_name": "Gian Stragiotti",
+        "avg_SOG_boat1": 20.80598859315589,
+        "avg_TWA_boat1": -6.11379372623574,
+        "maneuver_type": "undefined"
+      }
+    ]
+  },
+  {
+    "date": "11_06",
+    "person": "Gian",
+    "run": "11_06_Run3",
+    "intervals": [
+      {
+        "maneuver_index": 1,
+        "start_time": 1749646320.056,
+        "end_time": 1749646739.96,
+        "duration": 419.904000043869,
+        "boat1_name": "SenseBoard",
+        "avg_SOG_boat1": 19.84257142857143,
+        "avg_TWA_boat1": 11.915226904761903,
+        "maneuver_type": "undefined"
+      }
+    ]
+  },
+  {
+    "date": "11_06",
+    "person": "Gian",
+    "run": "11_06_Run4",
+    "intervals": [
+      {
+        "maneuver_index": 1,
+        "start_time": 1749646860.06,
+        "end_time": 1749647279.957,
+        "duration": 419.8970000743866,
+        "boat1_name": "SenseBoard",
+        "avg_SOG_boat1": 20.560071428571426,
+        "avg_TWA_boat1": -12.004377619047622,
+        "maneuver_type": "undefined"
+      }
+    ]
+  },
+  {
+    "date": "11_06",
+    "person": "Gian",
+    "run": "11_06_Run5",
+    "intervals": [
+      {
+        "maneuver_index": 1,
+        "start_time": 1749647460.049,
+        "end_time": 1749647879.956,
+        "duration": 419.90700006484985,
+        "boat1_name": "SenseBoard",
+        "avg_SOG_boat1": 20.494880952380953,
+        "avg_TWA_boat1": -3.104705238095238,
+        "maneuver_type": "undefined"
+      }
+    ]
+  },
+  {
+    "date": "11_06",
+    "person": "Karl",
+    "run": "11_06_Run1",
+    "intervals": [
+      {
+        "maneuver_index": 1,
+        "start_time": 1749644640.072,
+        "end_time": 1749645059.961,
+        "duration": 419.88899993896484,
+        "boat1_name": "Karl Maeder",
+        "avg_SOG_boat1": 19.651023809523807,
+        "avg_TWA_boat1": 4.940996666666664,
+        "maneuver_type": "undefined"
+      }
+    ]
+  },
+  {
+    "date": "11_06",
+    "person": "Karl",
+    "run": "11_06_Run2",
+    "intervals": [
+      {
+        "maneuver_index": 1,
+        "start_time": 1749645360.048,
+        "end_time": 1749645779.959,
+        "duration": 419.91100001335144,
+        "boat1_name": "Karl Maeder",
+        "avg_SOG_boat1": 19.745714285714286,
+        "avg_TWA_boat1": 7.788205952380953,
+        "maneuver_type": "undefined"
+      }
+    ]
+  },
+  {
+    "date": "11_06",
+    "person": "Karl",
+    "run": "11_06_Run3",
+    "intervals": [
+      {
+        "maneuver_index": 1,
+        "start_time": 1749646020.06,
+        "end_time": 1749646499.96,
+        "duration": 479.90000009536743,
+        "boat1_name": "Karl Maeder",
+        "avg_SOG_boat1": 18.24054166666667,
+        "avg_TWA_boat1": 11.646328333333335,
+        "maneuver_type": "undefined"
+      }
+    ]
+  },
+  {
+    "date": "11_06",
+    "person": "Karl",
+    "run": "11_06_Run4",
+    "intervals": [
+      {
+        "maneuver_index": 1,
+        "start_time": 1749646680.053,
+        "end_time": 1749647099.957,
+        "duration": 419.904000043869,
+        "boat1_name": "Karl Maeder",
+        "avg_SOG_boat1": 19.340214285714286,
+        "avg_TWA_boat1": -3.426387142857145,
+        "maneuver_type": "undefined"
+      }
+    ]
+  },
+  {
+    "date": "11_06",
+    "person": "Karl",
+    "run": "11_06_Run5",
+    "intervals": [
+      {
+        "maneuver_index": 1,
+        "start_time": 1749647340.073,
+        "end_time": 1749647759.957,
+        "duration": 419.8840000629425,
+        "boat1_name": "Karl Maeder",
+        "avg_SOG_boat1": 19.79342857142857,
+        "avg_TWA_boat1": 3.4620280952380957,
+        "maneuver_type": "undefined"
+      }
+    ]
+  },
+  {
+    "date": "11_06",
+    "person": "Karl",
+    "run": "11_06_Run6",
+    "intervals": [
+      {
+        "maneuver_index": 1,
+        "start_time": 1749648060.073,
+        "end_time": 1749648479.96,
+        "duration": 419.88700008392334,
+        "boat1_name": "Karl Maeder",
+        "avg_SOG_boat1": 19.484,
+        "avg_TWA_boat1": 4.063575714285716,
+        "maneuver_type": "undefined"
+      }
+    ]
+  }
+]
