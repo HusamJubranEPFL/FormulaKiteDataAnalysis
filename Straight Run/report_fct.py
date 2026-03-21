@@ -15,7 +15,14 @@ def load_summary_intervals(summary_file="summary.json"):
         return {r["run"]: r["intervals"] for r in json.load(f)}
 
 def filter_interval(df, start, end):
-    return df[(df["SecondsSince1970"] >= start) & (df["SecondsSince1970"] <= end)].reset_index(drop=True)
+    start_idx = df.index[df["SecondsSince1970"] >= start][0]
+
+    # Get the 3 rows before, but not going below index 0
+    pre_rows_start = max(start_idx - 3, 0)
+    filtered_df = df.loc[pre_rows_start:]  # start from pre_rows_start
+    filtered_df = filtered_df[filtered_df["SecondsSince1970"] <= end].reset_index(drop=True)
+    return filtered_df
+    #return df[(df["SecondsSince1970"] >= start) & (df["SecondsSince1970"] <= end)].reset_index(drop=True)
 
 def compute_stats(df, columns):
     stats = {}

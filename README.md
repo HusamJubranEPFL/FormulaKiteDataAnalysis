@@ -1,3 +1,17 @@
+## Important to read first!
+This repository was provided by the Swiss Sailing Team (SST) and then changed for the fall 2025 semester project. To see anything related to what the SST originally did, it is highly recommended to use the original code as for this project, many things were changed and therefore maybe not work anymore as intended. For this reason it is important to follow first exactly these instructions:
+
+**Instructions:**
+1. When running the Code, you should be in the "FormulaKiteAnalysis" folder
+2. Open the "Straight Run" folder (all models are currently saved there, the maneuver models and the straight line models)
+3. In the "Straight Run" folder, open the "merge_all.ipynb" file and run both cells, it should create two CSV files
+4. Still in the "Straight Run" folder, open the "addsenseboarddata.ipynb" file and run both cells, it should create two CSV files
+5. Still in the "Straight Run" folder, open the "merge_all_maneuvers.ipynb" file and run both cells, it should create two CSV files
+6. Still in the "Straight Run" folder, open the "addsenseboarddata_maneuvers.ipynb" file and run the cell, it should create two CSV files
+7. For the polynomial regression models, the random forest regression model and the MLP regression model which are used to model straight lines, open the "analysis_senseboard.ipynb" file in the "Straight Run" folder and run only the first three cells. It should create the models and plot the results and graphs. All the other cells which are below this can be ignored.
+8. For the LSTM model which is used for the maneuvers (and was also tried for the straight lines), open the "analysis_senseboard_maneuvers.ipynb" file in the "Straight Run" folder and run only the first three cells. It should create the models and plot the results and graphs. All the other cells which are below this can be ignored.
+
+
 # Formula Kite Data Analysis  
 
 This repository contains the datasets and analyses from the **Formula Kite testing campaign** held in **Port Camargue (France), June 6–11, 2025**.  
